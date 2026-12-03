@@ -83,7 +83,7 @@ input {
 
 .brand-name {
   display: flex;
-   color: #eee3d5;
+  color: #eee3d5;
   flex-direction: column;
   font: 500 1.65rem/.85 var(--serif);
 }
@@ -122,9 +122,9 @@ input {
   margin-left: auto;
   padding: .45rem .8rem;
   border-radius: 10px;
-  border: 1px solid  #eee3d5;
+  border: 1px solid #eee3d5;
   color: var(--wine);
-   color: #eee3d5;
+  color: #eee3d5;
   font-size: .76rem;
   letter-spacing: .1em;
   text-decoration: none;
@@ -359,9 +359,11 @@ input {
   font: 500 clamp(2.4rem, 4.7vw, 4rem)/.98 var(--serif);
   letter-spacing: -.02em;
 }
-.story{
+
+.story {
   margin-top: 20px;
 }
+
 .section-heading>p:last-child {
   color: var(--muted);
   font-size: .88rem;
@@ -453,7 +455,7 @@ input {
 .c1,
 .c2,
 .c3,
-.c4{
+.c4 {
   border-radius: 10%;
   text-align: center;
 }
@@ -495,7 +497,7 @@ input {
   color: #e3c38a;
 }
 
-.collection-intro > p {
+.collection-intro>p {
   max-width: 430px;
   margin-top: .6rem;
   color: var(--muted);
@@ -519,7 +521,7 @@ input {
   object-position: center 42%;
 }
 
-.section product-section{
+.section product-section {
   bottom: 0;
   top: 0;
 }
@@ -543,7 +545,7 @@ input {
   background: #fbf8f2;
 }
 
-.buy-card > img {
+.buy-card>img {
   display: block;
   width: 100%;
   height: clamp(190px, 22vw, 270px);
@@ -579,7 +581,7 @@ input {
   text-transform: uppercase;
 }
 
-.buy-card-copy > p:not(.eyebrow):not(.buy-card-note) {
+.buy-card-copy>p:not(.eyebrow):not(.buy-card-note) {
   margin: .45rem 0 .8rem;
   color: var(--muted);
   font-size: .67rem;
@@ -805,7 +807,7 @@ input {
   background: #28171a;
   color: #eee3d5;
 }
-  
+
 .foot-in {
   display: flex;
   justify-content: space-between;
@@ -858,7 +860,7 @@ input {
   .announce {
     font-size: .58rem;
     letter-spacing: .07em;
-    color:#000;
+    color: #000;
   }
 
   .site-header {
@@ -870,6 +872,11 @@ input {
   .menu-btn {
     display: flex;
     flex-direction: column;
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
     gap: 5px;
     color: white;
     padding: .45rem;
@@ -880,8 +887,8 @@ input {
 
   .menu-btn span {
     display: block;
-    width: 19px;
-    height: 1px;
+    width: 22px;
+    height: 2px;
     background: #eee3d5;
     transition: transform .2s, opacity .2s;
   }
@@ -910,7 +917,9 @@ input {
   .nav {
     position: absolute;
     top: 100%;
-    height: 700px;
+    height: 800px;
+    max-height: calc(100svh - 72px);
+    overflow-y: auto;
     left: 0;
     right: 0;
     display: none;
@@ -939,8 +948,9 @@ input {
   }
 
   .hero {
-    min-height: 640px;
+    min-height: max(520px, calc(100svh - 72px));
     grid-template-columns: 1fr;
+    align-items: end;
   }
 
   .hero-art {
@@ -957,17 +967,17 @@ input {
   }
 
   .hero-art::after {
-    background: linear-gradient(90deg, rgba(246, 239, 229, .96) 0%, rgba(246, 239, 229, .78) 56%, rgba(42, 16, 22, .08) 100%);
+    background: linear-gradient(90deg, rgb(246, 239, 229) 0%, rgba(246, 239, 229, .78) 56%, rgba(42, 16, 22, .08) 100%);
   }
 
   .hero-art img {
-    object-position: 66% 20%;
+    object-position: 60% 0%;
   }
 
   .hero-text {
     width: min(520px, 86%);
     margin: 0 7%;
-    padding: 4rem 0 5rem;
+    padding: 10rem 0 3rem;
   }
 
   .hero h1 {
@@ -1021,7 +1031,7 @@ input {
     margin: .75rem 0;
   }
 
-  .collection-intro > p {
+  .collection-intro>p {
     max-width: 520px;
     margin-top: 0;
   }
@@ -1031,7 +1041,7 @@ input {
     gap: .7rem;
   }
 
-  .buy-card > img {
+  .buy-card>img {
     height: 190px;
   }
 
@@ -1043,7 +1053,7 @@ input {
     font-size: 1.1rem;
   }
 
-  .buy-card-copy > p:not(.eyebrow):not(.buy-card-note) {
+  .buy-card-copy>p:not(.eyebrow):not(.buy-card-note) {
     font-size: .62rem;
   }
 
@@ -1124,6 +1134,10 @@ input {
 
   .story-copy {
     text-align: center;
+  }
+
+  .story-copy h2{
+    font-size: 2.5rem;
   }
 
   .btn {
@@ -1249,7 +1263,7 @@ input {
 .news-appraisal .intro {
   max-width: 360px;
   margin: 0 0 22px;
- color: #5b4842;
+  color: #5b4842;
   font-family: Georgia, serif;
   font-size: 12.5px;
   line-height: 1.48;
@@ -1259,26 +1273,26 @@ input {
 .news-appraisal .contact-card {
   width: 100%;
   overflow: hidden;
-  border: 1.2px solid #cbbda3;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, .78);
+  border: 0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.808);
 }
 
 .news-appraisal .contact-card a,
-.news-appraisal .contact-card > div {
+.news-appraisal .contact-card>div {
   display: grid;
   grid-template-columns: 36px 1fr;
   align-items: center;
   gap: 8px;
-  min-height: 58px;
+  min-height: 58px; 
   padding: 8px 12px;
   color: #5b4842;
   text-decoration: none;
-  border-bottom: 1px solid #e7dcc8;
+  border-bottom: 0;
 }
 
 .news-appraisal .contact-card a:last-of-type,
-.news-appraisal .contact-card > div {
+.news-appraisal .contact-card>div {
   border-bottom: 0;
 }
 
@@ -1293,7 +1307,7 @@ input {
 
 .news-appraisal .contact-card small {
   color: #9a762f;
-  font-size: 9px;
+  font-size: .77rem;
   line-height: 1.2;
   text-transform: uppercase;
   letter-spacing: .08em;
@@ -1302,7 +1316,7 @@ input {
 .news-appraisal .contact-card strong {
   margin-top: 2px;
   color: #4b2925;
-  font-size: 11px;
+  font-size:.88rem;
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
@@ -1363,8 +1377,15 @@ input {
   padding: 16px 16px 12px;
 }
 
-.news-appraisal .next-card h2 { margin-bottom: 8px; }
-.news-appraisal .next-card ul { margin: 0; padding: 0; list-style: none; }
+.news-appraisal .next-card h2 {
+  margin-bottom: 8px;
+}
+
+.news-appraisal .next-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 
 .news-appraisal .next-card li {
   position: relative;
@@ -1397,7 +1418,10 @@ input {
   padding: 11px 15px;
 }
 
-.news-appraisal .tips-card h2 { margin-bottom: 2px; }
+.news-appraisal .tips-card h2 {
+  margin-bottom: 2px;
+}
+
 .news-appraisal .tips-card p {
   max-width: 280px;
   margin: 0 0 0 27px;
@@ -1408,7 +1432,7 @@ input {
 .news-appraisal .form-card {
   min-height: 394px;
   padding: 27px 30px 18px;
-  border: 1.5px solid #cbbda1;
+  border: 0;
   border-radius: 14px;
   background: rgba(255, 255, 255, .94);
   box-shadow: 0 12px 24px rgba(91, 74, 46, .10);
@@ -1421,11 +1445,13 @@ input {
   gap: 12px 14px;
 }
 
-.news-appraisal .field { min-width: 0; }
+.news-appraisal .field {
+  min-width: 0;
+}
 
 .news-appraisal .field label,
 .news-appraisal .count-field legend,
-.news-appraisal .upload-field > label:first-child {
+.news-appraisal .upload-field>label:first-child {
   display: block;
   margin: 0 0 6px;
   color: #591923;
@@ -1437,7 +1463,9 @@ input {
 }
 
 .news-appraisal .field label span,
-.news-appraisal .count-field legend span { color: #b63b32; }
+.news-appraisal .count-field legend span {
+  color: #b63b32;
+}
 
 .news-appraisal .field input,
 .news-appraisal .field select,
@@ -1472,19 +1500,28 @@ input {
 }
 
 .news-appraisal .field input::placeholder,
-.news-appraisal .field textarea::placeholder { color: #9d9999; }
+.news-appraisal .field textarea::placeholder {
+  color: #9d9999;
+}
+
 .news-appraisal .field input:focus,
 .news-appraisal .field select:focus,
-.news-appraisal .field textarea:focus { border-color: #b8975d; }
+.news-appraisal .field textarea:focus {
+  border-color: #b8975d;
+}
+
 .news-appraisal .field input.invalid,
 .news-appraisal .field select.invalid,
-.news-appraisal .field textarea.invalid { border-color: #b63b32; }
+.news-appraisal .field textarea.invalid {
+  border-color: #b63b32;
+}
 
 .news-appraisal .phone-field {
   position: relative;
   height: 38px;
   direction: ltr;
 }
+
 .news-appraisal .phone-field input {
   padding-left: 52px;
   direction: ltr;
@@ -1519,8 +1556,14 @@ input {
   gap: 20px;
 }
 
-.news-appraisal .count-options label { cursor: pointer; }
-.news-appraisal .count-options input { position: absolute; opacity: 0; }
+.news-appraisal .count-options label {
+  cursor: pointer;
+}
+
+.news-appraisal .count-options input {
+  position: absolute;
+  opacity: 0;
+}
 
 .news-appraisal .count-options span {
   height: 38px;
@@ -1534,14 +1577,16 @@ input {
   font-weight: 500;
 }
 
-.news-appraisal .count-options input:checked + span {
+.news-appraisal .count-options input:checked+span {
   border-color: #591923;
   background: linear-gradient(135deg, #6a2030, #4b1019);
   color: #fff;
   box-shadow: 0 2px 7px rgba(87, 28, 40, .12);
 }
 
-.news-appraisal .upload-field { margin-top: 14px; }
+.news-appraisal .upload-field {
+  margin-top: 14px;
+}
 
 .news-appraisal .upload-box {
   height: 83px;
@@ -1562,7 +1607,9 @@ input {
   background: #fbf5e9;
 }
 
-.news-appraisal .upload-box input { display: none; }
+.news-appraisal .upload-box input {
+  display: none;
+}
 
 .news-appraisal .upload-box svg {
   width: 20px;
@@ -1575,8 +1622,16 @@ input {
   stroke-linejoin: round;
 }
 
-.news-appraisal .upload-box strong { font-size: 11px; line-height: 1.3; }
-.news-appraisal .upload-box small { color: #8c4d2c; font-size: 9px; line-height: 1.35; }
+.news-appraisal .upload-box strong {
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.news-appraisal .upload-box small {
+  color: #8c4d2c;
+  font-size: 9px;
+  line-height: 1.35;
+}
 
 .news-appraisal .submit-btn {
   width: 100%;
@@ -1591,8 +1646,13 @@ input {
   letter-spacing: .3px;
 }
 
-.news-appraisal .submit-btn:hover { background: #731e30; }
-.news-appraisal .submit-btn:active { transform: translateY(1px); }
+.news-appraisal .submit-btn:hover {
+  background: #731e30;
+}
+
+.news-appraisal .submit-btn:active {
+  transform: translateY(1px);
+}
 
 .news-appraisal .privacy {
   margin: 10px 0 0;
@@ -1620,7 +1680,10 @@ input {
   transition: .2s ease;
 }
 
-.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
 
 @media (max-width: 760px) {
   .news-appraisal {
@@ -1629,10 +1692,21 @@ input {
     gap: 20px;
   }
 
-  .news-appraisal .appraisal-info { padding-top: 18px; }
-  .news-appraisal .appraisal-info h1 { font-size: 38px; }
-  .news-appraisal .next-card { min-height: auto; }
-  .news-appraisal .form-card { min-height: auto; }
+  .news-appraisal .appraisal-info {
+    padding-top: 18px;
+  }
+
+  .news-appraisal .appraisal-info h1 {
+    font-size: 38px;
+  }
+
+  .news-appraisal .next-card {
+    min-height: auto;
+  }
+
+  .news-appraisal .form-card {
+    min-height: auto;
+  }
 }
 
 @media (max-width: 420px) {
@@ -1644,11 +1718,45 @@ input {
     width: 100%;
   }
 
-  .news-appraisal .appraisal-info h1 { font-size: 34px; }
-  .news-appraisal .intro { margin-bottom: 16px; }
-  .news-appraisal .tips-card { margin-bottom: 2px; }
-  .news-appraisal .form-card { padding: 20px 16px 16px; }
-  .news-appraisal .form-grid { grid-template-columns: 1fr; gap: 12px; }
-  .news-appraisal .count-options { grid-template-columns: 1fr 1fr; }
-  .news-appraisal .upload-box { height: 92px; }
+  .news-appraisal .appraisal-info h1 {
+    font-size: 34px;
+  }
+
+  .news-appraisal .intro {
+    margin-bottom: 16px;
+  }
+
+  .news-appraisal .tips-card {
+    margin-bottom: 2px;
+  }
+
+  .news-appraisal .form-card {
+    padding: 20px 16px 16px;
+  }
+
+  .news-appraisal .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .news-appraisal .field label {
+    margin-bottom: 8px;
+  }
+
+  .news-appraisal .phone-field,
+  .news-appraisal .field input {
+    width: 100%;
+  }
+
+  .news-appraisal .field input {
+    min-width: 0;
+  }
+
+  .news-appraisal .count-options {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .news-appraisal .upload-box {
+    height: 92px;
+  }
 }
