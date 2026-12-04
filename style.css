@@ -977,7 +977,7 @@ input {
   .hero-text {
     width: min(520px, 86%);
     margin: 0 7%;
-    padding: 10rem 0 15rem;
+    padding: 10rem 0 10rem;
   }
 
   .hero h1 {
