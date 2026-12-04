@@ -547,9 +547,18 @@ input {
 
 .buy-card>img {
   display: block;
-  width: 100%;
+  width: 20%;
   height: clamp(190px, 22vw, 270px);
   object-fit: cover;
+   object-position: top;
+}
+
+.section-collection .buy-card > img {
+  width: 100%;
+  height: 400px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 35%;
 }
 
 .buy-card-copy {
@@ -784,8 +793,8 @@ input {
 .story-visual img {
   display: block;
   width: min(250px, 100%);
-  width: 400px;
-  height: 500px;
+  width: 100%;
+  height: auto;
   margin: auto;
   box-shadow: 0 16px 42px rgba(49, 26, 22, .13);
 }
@@ -1129,7 +1138,8 @@ input {
   }
 
   .story-visual img {
-    width: 300px;
+    width: 200px;
+    height: auto;
   }
 
   .story-copy {
@@ -1683,6 +1693,40 @@ input {
 .toast.show {
   opacity: 1;
   transform: translate(-50%, 0);
+}
+
+.whatsapp-float {
+  position: fixed;
+  z-index: 20;
+  right: max(22px, env(safe-area-inset-right));
+  bottom: max(22px, env(safe-area-inset-bottom));
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #25d366;
+  box-shadow: 0 5px 18px rgba(59, 58, 58, 0.795);
+  color: #fff;
+  transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.whatsapp-float:hover {
+  background: #1ebe5d;
+  box-shadow: 0 7px 22px rgba(0, 0, 0, .27);
+  transform: translateY(-2px);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid #c99d27;
+  outline-offset: 4px;
+}
+
+.whatsapp-float svg {
+  width: 33px;
+  height: 33px;
+  fill: currentColor;
 }
 
 @media (max-width: 760px) {
