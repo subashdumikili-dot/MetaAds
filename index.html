@@ -192,17 +192,26 @@
       </aside>
       <section class="form-card" aria-label="Saree appraisal form">
 
-        <form id="appraisal-form" novalidate>
+        <form id="appraisal-form">
+          <h2 class="enquiry-title">Customer Details</h2>
           <div class="form-grid">
 
             <div class="field">
-              <label for="full-name">CUSTOMER NAME <span>*</span></label>
-              <input id="full-name" name="name" type="text" placeholder="Enter your full name" required>
+
+              <div class="input-icon-field">
+                <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="8" r="3.5"></circle>
+                  <path d="M5 20c.7-3.5 3.1-5.3 7-5.3s6.3 1.8 7 5.3"></path>
+                </svg>
+                <input id="full-name" name="name" type="text" placeholder="Enter your full name" required>
+              </div>
             </div>
 
             <div class="field">
-              <label for="mobile">MOBILE NUMBER <span>*</span></label>
               <div class="phone-field">
+                <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M7.2 3.5h3l1.5 4-2 1.6a15 15 0 0 0 5.2 5.2l1.6-2 4 1.5v3c0 1.1-.9 2-2 2C10 18.8 5.2 14 5.2 7.5c0-1.1.9-2 2-2Z"></path>
+                </svg>
                 <span class="country-code">+91</span>
                 <input id="mobile" name="mobile" type="tel" inputmode="numeric" maxlength="10" placeholder="98765 43210"
                   required>
@@ -210,35 +219,57 @@
             </div>
 
             <div class="field">
-              <label for="locality">CUSTOMER LOCATION <span>*</span></label>
-              <input id="locality" name="locality" type="text" placeholder="Enter your location" required>
+              <div class="input-icon-field">
+                <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path>
+                  <circle cx="12" cy="10" r="2.2"></circle>
+                </svg>
+                <input id="locality" name="locality" type="text" placeholder="Enter your location" required>
+              </div>
             </div>
 
             <div class="field">
-              <label for="weave">SAREE CATEGORY <span>*</span></label>
-              <select id="weave" name="weave" required>
-                <option value="">Select Saree Category</option>
-                <option value="Kanchipuram Silk">Kanchipuram Silk</option>
-                <option value="Banarasi Silk">Banarasi Silk</option>
-                <option value="Paithani Silk">Paithani Silk</option>
-                <option value="Mysore Silk">Mysore Silk</option>
-                <option value="Pure Silk">Pure Silk</option>
-                <option value="Wedding Saree">Wedding Saree</option>
-                <option value="Designer Silk">Designer Silk</option>
-                <option value="Other">Other Saree</option>
-              </select>
+              <div class="input-icon-field">
+                <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m4 8 8-4 8 4-8 4-8-4Z"></path>
+                  <path d="m4 12 8 4 8-4M4 16l8 4 8-4M4 8v8m16-8v8"></path>
+                </svg>
+                <select id="weave" name="weave" required>
+                  <option value="">Select Saree Category</option>
+                  <option value="Kanchipuram Silk">Kanchipuram Silk</option>
+                  <option value="Banarasi Silk">Banarasi Silk</option>
+                  <option value="Paithani Silk">Paithani Silk</option>
+                  <option value="Mysore Silk">Mysore Silk</option>
+                  <option value="Pure Silk">Pure Silk</option>
+                  <option value="Wedding Saree">Wedding Saree</option>
+                  <option value="Designer Silk">Designer Silk</option>
+                  <option value="Other">Other Saree</option>
+                </select>
+              </div>
             </div>
 
           </div>
 
           <div class="field message-field">
-            <label for="message">MESSAGE (OPTIONAL)</label>
-            <textarea id="message" name="message" rows="4"
-              placeholder="Tell us anything else about your saree or enquiry (or) Feedback"></textarea>
+            <div class="input-icon-field textarea-icon-field">
+              <svg class="field-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-9.5a7.5 7.5 0 1 1 17 0Z"></path>
+                <path d="M8 11h8M8 14.5h5"></path>
+              </svg>
+              <textarea id="message" name="message" rows="4"
+                placeholder="Tell us anything else about your saree or enquiry (or) Feedback"></textarea>
+            </div>
+          </div>
+
+          <div class="agreement-row">
+            <input id="agreement" name="agreement" type="checkbox" required>
+            <label for="agreement">
+              I agree to the <a href="#terms">Terms &amp; Conditions</a> and <a href="#privacy">Privacy Policy</a>.
+            </label>
           </div>
 
           <button class="submit-btn" type="submit">
-            SUBMIT ENQUIRY FOR VALUATION
+            SUBMIT ENQUIRY <span aria-hidden="true">→</span>
           </button>
         </form>
       </section>

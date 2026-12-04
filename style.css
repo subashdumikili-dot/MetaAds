@@ -977,7 +977,7 @@ input {
   .hero-text {
     width: min(520px, 86%);
     margin: 0 7%;
-    padding: 10rem 0 3rem;
+    padding: 10rem 0 15rem;
   }
 
   .hero h1 {
@@ -1532,7 +1532,7 @@ input {
   position: absolute;
   z-index: 1;
   left: 10px;
-  top: 85%;
+  top: 100%;
   height: 20px;
   display: flex;
   align-items: center;
@@ -1862,5 +1862,205 @@ input {
 
   .news-appraisal {
     width: min(1600px, calc(100% - 160px));
+  }
+}
+
+.news-appraisal .form-card {
+  min-width: 0;
+  padding: 32px clamp(22px, 3.5vw, 44px);
+  border: 1px solid #fdfdfc;
+  border-radius: 22px;
+  background: linear-gradient(145deg, #fffefa 0%, #fbf5e9 100%);
+  box-shadow: 0 18px 42px rgba(62, 24, 31, .12), 0 3px 10px rgba(128, 96, 46, .08);
+}
+
+.news-appraisal .enquiry-form-header {
+  height: auto;
+  margin: 0 0 5px;
+  overflow: visible;
+  text-align: center;
+}
+
+.news-appraisal .enquiry-form-header img {
+  width: 118px;
+  height: 94px;
+  object-fit: contain;
+}
+
+.news-appraisal #appraisal-form {
+  scroll-margin-top: 180px;
+}
+
+.news-appraisal .enquiry-title {
+  margin: 0 0 26px;
+  color: #591923;
+  font: 500 2.25rem/1.1 var(--serif);
+  text-align: center;
+}
+
+.news-appraisal .form-grid {
+  gap: 20px 18px;
+}
+
+.news-appraisal .field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #591923;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .035em;
+}
+
+.news-appraisal .input-icon-field,
+.news-appraisal .phone-field {
+  position: relative;
+}
+
+.news-appraisal .input-icon-field > .field-icon,
+.news-appraisal .phone-field > .field-icon {
+  position: absolute;
+  z-index: 1;
+  top: 55%;
+  left: 13px;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: #a77a31;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.news-appraisal .input-icon-field > input,
+.news-appraisal .input-icon-field > select {
+  padding-left: 40px;
+}
+
+.news-appraisal .input-icon-field > textarea {
+  padding-left: 40px;
+}
+
+.news-appraisal .textarea-icon-field > .field-icon {
+  top: 14px;
+  transform: none;
+}
+
+.news-appraisal .field input,
+.news-appraisal .field select,
+.news-appraisal .field textarea {
+  border: 1px solid #d9cdb7;
+  border-radius: 9px;
+  background: #fffefa;
+  color: #382723;
+  font-size: .9rem;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.news-appraisal .field input,
+.news-appraisal .field select {
+  height: 48px;
+}
+
+.news-appraisal .field textarea {
+  min-height: 116px;
+  padding: 12px 14px;
+  font-size: .9rem;
+}
+
+.news-appraisal .textarea-icon-field > textarea {
+  padding-left: 40px;
+}
+
+.news-appraisal .message-field {
+  margin-top: 20px;
+}
+
+.news-appraisal .field input:focus,
+.news-appraisal .field select:focus,
+.news-appraisal .field textarea:focus {
+  border-color: #a77a31;
+  box-shadow: 0 0 0 3px rgba(196, 158, 77, .16);
+}
+
+.news-appraisal .phone-field {
+  height: 55px;
+}
+
+.news-appraisal .phone-field input {
+  height: 48px;
+  padding-left: 72px;
+}
+
+.news-appraisal .country-code {
+  left: 39px;
+  top: 58%;
+}
+
+.news-appraisal .agreement-row {
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 20px;
+  color: #513b34;
+  font-size: .84rem;
+}
+
+.news-appraisal .agreement-row input {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  accent-color: #591923;
+}
+
+.news-appraisal .agreement-row label {
+  color: #513b34;
+  font-size: inherit;
+  line-height: 1.5;
+}
+
+.news-appraisal .agreement-row a {
+  color: #761d2e;
+  text-underline-offset: 2px;
+}
+
+.news-appraisal .submit-btn {
+  min-height: 54px;
+  height: auto;
+  margin-top: 22px;
+  border-radius: 10px;
+  background: #591923;
+  box-shadow: 0 7px 16px rgba(89, 25, 35, .18);
+  cursor: pointer;
+  font-size: .85rem;
+  letter-spacing: .09em;
+  transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.news-appraisal .submit-btn:hover {
+  background: #741f30;
+  box-shadow: 0 9px 20px rgba(89, 25, 35, .24);
+}
+
+.news-appraisal .submit-btn:disabled {
+  cursor: wait;
+  opacity: .75;
+}
+
+@media (max-width: 560px) {
+  .news-appraisal .form-card {
+    padding: 24px 18px;
+    border-radius: 17px;
+  }
+
+  .news-appraisal .enquiry-title {
+    margin-bottom: 22px;
+    font-size: 2rem;
+  }
+
+  .news-appraisal .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 17px;
   }
 }
