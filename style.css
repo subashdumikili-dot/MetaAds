@@ -550,10 +550,10 @@ input {
   width: 20%;
   height: clamp(190px, 22vw, 270px);
   object-fit: cover;
-   object-position: top;
+  object-position: top;
 }
 
-.section-collection .buy-card > img {
+.section-collection .buy-card>img {
   width: 100%;
   height: 400px;
   aspect-ratio: 4 / 5;
@@ -1048,10 +1048,11 @@ input {
   .buy-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: .7rem;
+    height: auto;
   }
 
   .buy-card>img {
-    height: 190px;
+    height: clamp(60px, 22vw, 20px);
   }
 
   .buy-card-copy {
@@ -1138,7 +1139,7 @@ input {
   }
 
   .story-visual img {
-    width: 200px;
+    width: 100%;
     height: auto;
   }
 
@@ -1146,7 +1147,7 @@ input {
     text-align: center;
   }
 
-  .story-copy h2{
+  .story-copy h2 {
     font-size: 2.5rem;
   }
 
@@ -1294,7 +1295,7 @@ input {
   grid-template-columns: 36px 1fr;
   align-items: center;
   gap: 8px;
-  min-height: 58px; 
+  min-height: 58px;
   padding: 8px 12px;
   color: #5b4842;
   text-decoration: none;
@@ -1326,7 +1327,7 @@ input {
 .news-appraisal .contact-card strong {
   margin-top: 2px;
   color: #4b2925;
-  font-size:.88rem;
+  font-size: .88rem;
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
@@ -1437,6 +1438,11 @@ input {
   margin: 0 0 0 27px;
   font-size: 10px;
   line-height: 1.35;
+}
+
+.story-visual img {
+  width: 200px;
+  height: auto;
 }
 
 .news-appraisal .form-card {
@@ -1960,8 +1966,8 @@ input {
   position: relative;
 }
 
-.news-appraisal .input-icon-field > .field-icon,
-.news-appraisal .phone-field > .field-icon {
+.news-appraisal .input-icon-field>.field-icon,
+.news-appraisal .phone-field>.field-icon {
   position: absolute;
   z-index: 1;
   top: 55%;
@@ -1977,16 +1983,16 @@ input {
   pointer-events: none;
 }
 
-.news-appraisal .input-icon-field > input,
-.news-appraisal .input-icon-field > select {
+.news-appraisal .input-icon-field>input,
+.news-appraisal .input-icon-field>select {
   padding-left: 40px;
 }
 
-.news-appraisal .input-icon-field > textarea {
+.news-appraisal .input-icon-field>textarea {
   padding-left: 40px;
 }
 
-.news-appraisal .textarea-icon-field > .field-icon {
+.news-appraisal .textarea-icon-field>.field-icon {
   top: 14px;
   transform: none;
 }
@@ -2013,7 +2019,7 @@ input {
   font-size: .9rem;
 }
 
-.news-appraisal .textarea-icon-field > textarea {
+.news-appraisal .textarea-icon-field>textarea {
   padding-left: 40px;
 }
 
