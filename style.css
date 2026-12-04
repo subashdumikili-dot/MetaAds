@@ -1760,3 +1760,107 @@ input {
     height: 92px;
   }
 }
+
+@media (min-width: 1400px) {
+  .site-header {
+    min-height: 96px;
+    padding-inline: 7vw;
+  }
+
+  .brand img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .brand-name {
+    font-size: 1.9rem;
+  }
+
+  .nav {
+    gap: 3.5rem;
+  }
+
+  .nav a,
+  .cart-btn {
+    font-size: .88rem;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(520px, .78fr);
+    min-height: min(820px, calc(100svh - 96px));
+  }
+
+  .hero-art {
+    min-height: 820px;
+  }
+
+  .hero-text {
+    width: min(760px, 82%);
+  }
+
+  .hero h1 {
+    font-size: 7.5rem;
+  }
+
+  .hero-text>p:not(.eyebrow):not(.trust) {
+    max-width: 540px;
+    font-size: 1.05rem;
+  }
+
+  .section,
+  .collection-intro,
+  .buy-grid,
+  .foot-in {
+    width: min(1600px, 100%);
+    max-width: 1600px;
+  }
+
+  .section {
+    padding-inline: 6rem;
+  }
+
+  .section-heading h2,
+  .feature h2,
+  .story h2 {
+    font-size: 4.8rem;
+  }
+
+  .cats,
+  .buy-grid,
+  .grid {
+    gap: 1.5rem;
+  }
+
+  .cat {
+    min-height: 390px;
+  }
+
+  .cat span {
+    font-size: 2.35rem;
+  }
+
+  .buy-card>img {
+    height: 330px;
+  }
+
+  .buy-card h3 {
+    font-size: 1.5rem;
+  }
+
+  .buy-card-copy>p:not(.eyebrow):not(.buy-card-note) {
+    font-size: .78rem;
+  }
+
+  .story {
+    width: min(1120px, 90%);
+  }
+
+  .story-visual img {
+    width: 480px;
+    height: 600px;
+  }
+
+  .news-appraisal {
+    width: min(1600px, calc(100% - 160px));
+  }
+}
