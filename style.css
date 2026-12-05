@@ -1742,7 +1742,7 @@ input {
 .whatsapp-float {
   position: fixed;
   z-index: 20;
-  right: max(2px, env(safe-area-inset-right));
+  right: max(10px, env(safe-area-inset-right));
   bottom: max(65px, calc(env(safe-area-inset-bottom) + 48px));
   display: grid;
   width: 58px;
