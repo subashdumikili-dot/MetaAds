@@ -537,6 +537,7 @@ input {
 
 .buy-card {
   display: flex;
+  width: 100%;
   min-width: 0;
   flex-direction: column;
   overflow: hidden;
@@ -792,7 +793,7 @@ input {
 
 .story-visual img {
   display: block;
-  width: min(250px, 100%);
+  width: min(500px, 100%);
   width: 100%;
   height: auto;
   margin: auto;
@@ -866,6 +867,21 @@ input {
 }
 
 @media (max-width: 760px) {
+  .buy-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .buy-card {
+    width: 100%;
+  }
+
+  .section-collection .buy-card>img {
+    width: 100%;
+    height: 360px;
+    aspect-ratio: auto;
+  }
+
   .announce {
     font-size: .58rem;
     letter-spacing: .07em;
@@ -1046,13 +1062,20 @@ input {
   }
 
   .buy-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: .7rem;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: 100%;
     height: auto;
   }
 
   .buy-card>img {
-    height: clamp(60px, 22vw, 20px);
+    width: 100%;
+    height: 360px;
+  }
+
+  .section-collection .buy-card>img {
+    height: 360px;
+    aspect-ratio: auto;
   }
 
   .buy-card-copy {
@@ -1132,15 +1155,17 @@ input {
   }
 
   .story {
-    grid-template-columns: 1fr;
+    grid-template-columns: 100%;
     gap: 2.5rem;
     width: 82%;
     padding: 5rem 0;
   }
 
   .story-visual img {
-    width: 100%;
-    height: auto;
+    width:100%;
+    height:auto;
+    object-fit: cover;
+    object-position: center;
   }
 
   .story-copy {
@@ -1170,6 +1195,19 @@ input {
 }
 
 @media (max-width: 320px) {
+  .buy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .buy-card {
+    width: 100%;
+  }
+
+  .section-collection .buy-card>img {
+    width: 100%;
+    height: 260px;
+  }
+
   .site-header {
     gap: .4rem;
     padding-inline: .65rem;
@@ -1704,14 +1742,14 @@ input {
 .whatsapp-float {
   position: fixed;
   z-index: 20;
-  right: max(22px, env(safe-area-inset-right));
-  bottom: max(22px, env(safe-area-inset-bottom));
+  right: max(2px, env(safe-area-inset-right));
+  bottom: max(65px, calc(env(safe-area-inset-bottom) + 48px));
   display: grid;
   width: 58px;
   height: 58px;
   place-items: center;
   border: 2px solid #fff;
-  border-radius: 50%;
+  border-radius: 30%;
   background: #25d366;
   box-shadow: 0 5px 18px rgba(59, 58, 58, 0.795);
   color: #fff;
@@ -1903,11 +1941,6 @@ input {
 
   .story {
     width: min(1120px, 90%);
-  }
-
-  .story-visual img {
-    width: 480px;
-    height: 600px;
   }
 
   .news-appraisal {
